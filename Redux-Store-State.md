@@ -12,7 +12,6 @@ store = {
       [spotId] : {
         spotData,
       },
-
   },
   reviews: {
     spotReviews: {
