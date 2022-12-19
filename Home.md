@@ -1,4 +1,10 @@
-Wiki Links 
-* [API Documentation](https://github.com/drewduong/Prince-of-Bel-AirBnb/blob/main/README.md)
-* [Database Schema](https://github.com/drewduong/Prince-of-Bel-AirBnb/wiki/Database-Schema)
+## BEAUTIFUL DESTINATIONS WIKI
+
+
+
+### [API Documentation](https://github.com/drewduong/Prince-of-Bel-AirBnb/blob/main/README.md)
+### [Database Schema](https://github.com/drewduong/Prince-of-Bel-AirBnb/wiki/Database-Schema)
+### Feature List
+### Redux Store State
+
 
